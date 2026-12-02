@@ -1,0 +1,2698 @@
+{
+  "version": 1,
+  "name": "The other window",
+  "timezone": "Asia/Kolkata",
+  "lookback_hours": 48,
+  "retention_days": 14,
+  "filtering": "none",
+  "source_mode": "public-web-search",
+  "automation_enabled": false,
+  "topics": [
+    {
+      "id": "sports",
+      "label": "Football",
+      "interests": [
+        "Premier League football",
+        "UEFA Champions League"
+      ],
+      "terms": [
+        "premier league",
+        "champions league",
+        "uefa",
+        "manchester united",
+        "chelsea",
+        "arsenal",
+        "liverpool",
+        "man city",
+        "football",
+        "epl",
+        "ucl"
+      ]
+    },
+    {
+      "id": "politics",
+      "label": "Politics & society",
+      "interests": [
+        "Tamil Nadu politics",
+        "Indian politics",
+        "Political philosophy",
+        "Political science",
+        "Sociology"
+      ],
+      "terms": [
+        "tamil nadu",
+        "dmk",
+        "aiadmk",
+        "bjp",
+        "parliament",
+        "politics",
+        "political",
+        "sociology",
+        "democracy",
+        "constitution",
+        "caste",
+        "election",
+        "தமிழ்நாடு",
+        "அரசியல்"
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "AI & data",
+      "interests": [
+        "AI",
+        "ML",
+        "Data science",
+        "LLMs",
+        "AI updates"
+      ],
+      "terms": [
+        "ai",
+        "ml",
+        "llm",
+        "llms",
+        "data science",
+        "machine learning",
+        "artificial intelligence",
+        "openai",
+        "anthropic",
+        "transformer",
+        "neural",
+        "deep learning"
+      ]
+    },
+    {
+      "id": "econ",
+      "label": "Economics & markets",
+      "interests": [
+        "Indian economy",
+        "Public policy",
+        "Latest economics research",
+        "Behavioural economics",
+        "Markets"
+      ],
+      "terms": [
+        "economy",
+        "economics",
+        "economic",
+        "behavioural",
+        "behavioral",
+        "public policy",
+        "inflation",
+        "gdp",
+        "rbi",
+        "markets",
+        "nifty",
+        "sensex",
+        "fiscal",
+        "monetary",
+        "randomised",
+        "randomized"
+      ]
+    },
+    {
+      "id": "startups",
+      "label": "Indian startups",
+      "interests": [
+        "Startup performance",
+        "Market performance",
+        "New startups",
+        "Startup updates"
+      ],
+      "terms": [
+        "indian startup",
+        "india startup",
+        "startup",
+        "startups",
+        "funding",
+        "venture capital",
+        "ipo",
+        "zomato",
+        "swiggy",
+        "zerodha",
+        "razorpay",
+        "freshworks",
+        "flipkart"
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "handle": "karthiks",
+      "enabled": true
+    },
+    {
+      "handle": "FFPPod",
+      "enabled": true
+    },
+    {
+      "handle": "lossfunk",
+      "enabled": true
+    },
+    {
+      "handle": "David_Ornstein",
+      "enabled": true
+    },
+    {
+      "handle": "getpeid",
+      "enabled": true
+    },
+    {
+      "handle": "ladyxtel",
+      "enabled": true
+    },
+    {
+      "handle": "AskPerplexity",
+      "enabled": true
+    },
+    {
+      "handle": "SauravDassss",
+      "enabled": true
+    },
+    {
+      "handle": "AshutoshRanka",
+      "enabled": true
+    },
+    {
+      "handle": "sidhant_sarthak",
+      "enabled": true
+    },
+    {
+      "handle": "samzsays",
+      "enabled": true
+    },
+    {
+      "handle": "monteskw",
+      "enabled": true
+    },
+    {
+      "handle": "b50",
+      "enabled": true
+    },
+    {
+      "handle": "91basispoints",
+      "enabled": true
+    },
+    {
+      "handle": "kolappan",
+      "enabled": true
+    },
+    {
+      "handle": "deiowner",
+      "enabled": true
+    },
+    {
+      "handle": "rahulsagar",
+      "enabled": true
+    },
+    {
+      "handle": "astro_reid",
+      "enabled": true
+    },
+    {
+      "handle": "jburnmurdoch",
+      "enabled": true
+    },
+    {
+      "handle": "praddy06",
+      "enabled": true
+    },
+    {
+      "handle": "SharadRaghavan",
+      "enabled": true
+    },
+    {
+      "handle": "localteaparty",
+      "enabled": true
+    },
+    {
+      "handle": "blocks",
+      "enabled": true
+    },
+    {
+      "handle": "jack",
+      "enabled": true
+    },
+    {
+      "handle": "mihir19297",
+      "enabled": true
+    },
+    {
+      "handle": "htomufc",
+      "enabled": true
+    },
+    {
+      "handle": "receipt_rama",
+      "enabled": true
+    },
+    {
+      "handle": "jerome_infant_A",
+      "enabled": true
+    },
+    {
+      "handle": "mukhoty",
+      "enabled": true
+    },
+    {
+      "handle": "lukeburgis",
+      "enabled": true
+    },
+    {
+      "handle": "lalithk06282553",
+      "enabled": true
+    },
+    {
+      "handle": "nothingindia",
+      "enabled": true
+    },
+    {
+      "handle": "absolutelydanny",
+      "enabled": true
+    },
+    {
+      "handle": "KartiPC",
+      "enabled": true
+    },
+    {
+      "handle": "kapskom",
+      "enabled": true
+    },
+    {
+      "handle": "soumya_pillai",
+      "enabled": true
+    },
+    {
+      "handle": "peterktodd",
+      "enabled": true
+    },
+    {
+      "handle": "CholamandalPann",
+      "enabled": true
+    },
+    {
+      "handle": "thinkymachines",
+      "enabled": true
+    },
+    {
+      "handle": "ClementDelangue",
+      "enabled": true
+    },
+    {
+      "handle": "odysseymovie",
+      "enabled": true
+    },
+    {
+      "handle": "AkaashSingh",
+      "enabled": true
+    },
+    {
+      "handle": "ashtom",
+      "enabled": true
+    },
+    {
+      "handle": "cleoabram",
+      "enabled": true
+    },
+    {
+      "handle": "AndrewYNg",
+      "enabled": true
+    },
+    {
+      "handle": "DalrympleWill",
+      "enabled": true
+    },
+    {
+      "handle": "geoffreyhinton",
+      "enabled": true
+    },
+    {
+      "handle": "NormSNLJokes",
+      "enabled": true
+    },
+    {
+      "handle": "nantha_kishore",
+      "enabled": true
+    },
+    {
+      "handle": "Gemini_Notebook",
+      "enabled": true
+    },
+    {
+      "handle": "Krishna_devaray",
+      "enabled": true
+    },
+    {
+      "handle": "AnthropicAI",
+      "enabled": true
+    },
+    {
+      "handle": "evefairbanks",
+      "enabled": true
+    },
+    {
+      "handle": "bijurao",
+      "enabled": true
+    },
+    {
+      "handle": "ShephaliBhatt",
+      "enabled": true
+    },
+    {
+      "handle": "MadrasMobile",
+      "enabled": true
+    },
+    {
+      "handle": "waitbutwhy",
+      "enabled": true
+    },
+    {
+      "handle": "YogeshG_24",
+      "enabled": true
+    },
+    {
+      "handle": "ilyasut",
+      "enabled": true
+    },
+    {
+      "handle": "ssi",
+      "enabled": true
+    },
+    {
+      "handle": "DeKoderAI",
+      "enabled": true
+    },
+    {
+      "handle": "PEN_Offl",
+      "enabled": true
+    },
+    {
+      "handle": "ylecun",
+      "enabled": true
+    },
+    {
+      "handle": "AmoghDS",
+      "enabled": true
+    },
+    {
+      "handle": "tunguz",
+      "enabled": true
+    },
+    {
+      "handle": "Akshat_World",
+      "enabled": true
+    },
+    {
+      "handle": "rmnth",
+      "enabled": true
+    },
+    {
+      "handle": "DhanarajSowmya",
+      "enabled": true
+    },
+    {
+      "handle": "cbkrish",
+      "enabled": true
+    },
+    {
+      "handle": "Dee_Gee__",
+      "enabled": true
+    },
+    {
+      "handle": "matthan",
+      "enabled": true
+    },
+    {
+      "handle": "itisthatis",
+      "enabled": true
+    },
+    {
+      "handle": "manuvichar",
+      "enabled": true
+    },
+    {
+      "handle": "rohlamba",
+      "enabled": true
+    },
+    {
+      "handle": "utsavmamoria",
+      "enabled": true
+    },
+    {
+      "handle": "OpenAI",
+      "enabled": true
+    },
+    {
+      "handle": "WiringTheBrain",
+      "enabled": true
+    },
+    {
+      "handle": "AravSrinivas",
+      "enabled": true
+    },
+    {
+      "handle": "ericschmidt",
+      "enabled": true
+    },
+    {
+      "handle": "xGPhilosophy",
+      "enabled": true
+    },
+    {
+      "handle": "balajis",
+      "enabled": true
+    },
+    {
+      "handle": "arthurmensch",
+      "enabled": true
+    },
+    {
+      "handle": "lmstudio",
+      "enabled": true
+    },
+    {
+      "handle": "MistralAI",
+      "enabled": true
+    },
+    {
+      "handle": "perplexity_ai",
+      "enabled": true
+    },
+    {
+      "handle": "UCSDDevEcon",
+      "enabled": true
+    },
+    {
+      "handle": "adamdangelo",
+      "enabled": true
+    },
+    {
+      "handle": "tszzl",
+      "enabled": true
+    },
+    {
+      "handle": "Suhail",
+      "enabled": true
+    },
+    {
+      "handle": "garrytan",
+      "enabled": true
+    },
+    {
+      "handle": "levie",
+      "enabled": true
+    },
+    {
+      "handle": "amasad",
+      "enabled": true
+    },
+    {
+      "handle": "nikitabier",
+      "enabled": true
+    },
+    {
+      "handle": "gdb",
+      "enabled": true
+    },
+    {
+      "handle": "paulg",
+      "enabled": true
+    },
+    {
+      "handle": "karpathy",
+      "enabled": true
+    },
+    {
+      "handle": "Austen",
+      "enabled": true
+    },
+    {
+      "handle": "sama",
+      "enabled": true
+    },
+    {
+      "handle": "miramurati",
+      "enabled": true
+    },
+    {
+      "handle": "MuhammadSmiry",
+      "enabled": true
+    },
+    {
+      "handle": "Timesofgaza",
+      "enabled": true
+    },
+    {
+      "handle": "FT",
+      "enabled": true
+    },
+    {
+      "handle": "SudhirSarnobat",
+      "enabled": true
+    },
+    {
+      "handle": "Kartheyyy",
+      "enabled": true
+    },
+    {
+      "handle": "madebygoogle",
+      "enabled": true
+    },
+    {
+      "handle": "RoyHistory1",
+      "enabled": true
+    },
+    {
+      "handle": "ScienceIsDope_",
+      "enabled": true
+    },
+    {
+      "handle": "kabervasuki",
+      "enabled": true
+    },
+    {
+      "handle": "NewYorker",
+      "enabled": true
+    },
+    {
+      "handle": "UpdatingOnRome",
+      "enabled": true
+    },
+    {
+      "handle": "Sidemen",
+      "enabled": true
+    },
+    {
+      "handle": "MagnusCarlsen",
+      "enabled": true
+    },
+    {
+      "handle": "ChesscomNews",
+      "enabled": true
+    },
+    {
+      "handle": "BVallabhassery",
+      "enabled": true
+    },
+    {
+      "handle": "markgoldbridge",
+      "enabled": true
+    },
+    {
+      "handle": "mahambare_vidya",
+      "enabled": true
+    },
+    {
+      "handle": "timurkuran",
+      "enabled": true
+    },
+    {
+      "handle": "rahul_tverma",
+      "enabled": true
+    },
+    {
+      "handle": "andymukherjee70",
+      "enabled": true
+    },
+    {
+      "handle": "PeopleForgetMan",
+      "enabled": true
+    },
+    {
+      "handle": "tylerdurdenand1",
+      "enabled": true
+    },
+    {
+      "handle": "AdamMGrant",
+      "enabled": true
+    },
+    {
+      "handle": "grumpeoldman",
+      "enabled": true
+    },
+    {
+      "handle": "BlessedMMA",
+      "enabled": true
+    },
+    {
+      "handle": "CharlesDoBronxs",
+      "enabled": true
+    },
+    {
+      "handle": "GeorgesStPierre",
+      "enabled": true
+    },
+    {
+      "handle": "danawhite",
+      "enabled": true
+    },
+    {
+      "handle": "TeamKhabib",
+      "enabled": true
+    },
+    {
+      "handle": "stylebender",
+      "enabled": true
+    },
+    {
+      "handle": "JonnyBones",
+      "enabled": true
+    },
+    {
+      "handle": "MKBHD",
+      "enabled": true
+    },
+    {
+      "handle": "GoogleDeepMind",
+      "enabled": true
+    },
+    {
+      "handle": "SmokeAwayyy",
+      "enabled": true
+    },
+    {
+      "handle": "PARInetwork",
+      "enabled": true
+    },
+    {
+      "handle": "PSainath_org",
+      "enabled": true
+    },
+    {
+      "handle": "sundarpichai",
+      "enabled": true
+    },
+    {
+      "handle": "hubermanlab",
+      "enabled": true
+    },
+    {
+      "handle": "kunalkamra88",
+      "enabled": true
+    },
+    {
+      "handle": "theliverdoc",
+      "enabled": true
+    },
+    {
+      "handle": "hmt_restock_bot",
+      "enabled": true
+    },
+    {
+      "handle": "lukaszkaiser",
+      "enabled": true
+    },
+    {
+      "handle": "DravidianForum",
+      "enabled": true
+    },
+    {
+      "handle": "dharanisalem",
+      "enabled": true
+    },
+    {
+      "handle": "Jasmine441",
+      "enabled": true
+    },
+    {
+      "handle": "livemint",
+      "enabled": true
+    },
+    {
+      "handle": "LiorOnAI",
+      "enabled": true
+    },
+    {
+      "handle": "suyashrai",
+      "enabled": true
+    },
+    {
+      "handle": "ravish_journo",
+      "enabled": true
+    },
+    {
+      "handle": "puram_politics",
+      "enabled": true
+    },
+    {
+      "handle": "tanejamainhoon",
+      "enabled": true
+    },
+    {
+      "handle": "_alice_evans",
+      "enabled": true
+    },
+    {
+      "handle": "mahimavashisht",
+      "enabled": true
+    },
+    {
+      "handle": "varungrover",
+      "enabled": true
+    },
+    {
+      "handle": "MrBeast",
+      "enabled": true
+    },
+    {
+      "handle": "talktodhee",
+      "enabled": true
+    },
+    {
+      "handle": "NoContextBrits",
+      "enabled": true
+    },
+    {
+      "handle": "IWTKQuiz",
+      "enabled": true
+    },
+    {
+      "handle": "AWS_Gov",
+      "enabled": true
+    },
+    {
+      "handle": "maxrodenbeck",
+      "enabled": true
+    },
+    {
+      "handle": "SuriyaStardom",
+      "enabled": true
+    },
+    {
+      "handle": "sugataraju",
+      "enabled": true
+    },
+    {
+      "handle": "Tk10Ranjith",
+      "enabled": true
+    },
+    {
+      "handle": "coldxman",
+      "enabled": true
+    },
+    {
+      "handle": "baradwajrangan",
+      "enabled": true
+    },
+    {
+      "handle": "MakkaFootball",
+      "enabled": true
+    },
+    {
+      "handle": "siennor",
+      "enabled": true
+    },
+    {
+      "handle": "shrutikapila",
+      "enabled": true
+    },
+    {
+      "handle": "Aakar__Patel",
+      "enabled": true
+    },
+    {
+      "handle": "ryanlongcomedy",
+      "enabled": true
+    },
+    {
+      "handle": "yenceesanjeev",
+      "enabled": true
+    },
+    {
+      "handle": "Ideas4India",
+      "enabled": true
+    },
+    {
+      "handle": "sharanidli",
+      "enabled": true
+    },
+    {
+      "handle": "metakovan",
+      "enabled": true
+    },
+    {
+      "handle": "ie_chennai",
+      "enabled": true
+    },
+    {
+      "handle": "tarauk",
+      "enabled": true
+    },
+    {
+      "handle": "Kasparov63",
+      "enabled": true
+    },
+    {
+      "handle": "FiftyTwoDotIn",
+      "enabled": true
+    },
+    {
+      "handle": "barunsmitra",
+      "enabled": true
+    },
+    {
+      "handle": "manuraj1983",
+      "enabled": true
+    },
+    {
+      "handle": "AbhinandanSekhr",
+      "enabled": true
+    },
+    {
+      "handle": "SneakyArt",
+      "enabled": true
+    },
+    {
+      "handle": "BShrayana",
+      "enabled": true
+    },
+    {
+      "handle": "OldTamilPoetry",
+      "enabled": true
+    },
+    {
+      "handle": "opencity_in",
+      "enabled": true
+    },
+    {
+      "handle": "chuck_gopal",
+      "enabled": true
+    },
+    {
+      "handle": "Roshanjnu",
+      "enabled": true
+    },
+    {
+      "handle": "pramit_b",
+      "enabled": true
+    },
+    {
+      "handle": "vishy64theking",
+      "enabled": true
+    },
+    {
+      "handle": "Schandillia",
+      "enabled": true
+    },
+    {
+      "handle": "TheJCBPrize",
+      "enabled": true
+    },
+    {
+      "handle": "Tharun_udaya",
+      "enabled": true
+    },
+    {
+      "handle": "xpresstn",
+      "enabled": true
+    },
+    {
+      "handle": "ShivamShankarS",
+      "enabled": true
+    },
+    {
+      "handle": "josyjosephkj",
+      "enabled": true
+    },
+    {
+      "handle": "MonaPachake",
+      "enabled": true
+    },
+    {
+      "handle": "SWGoldman",
+      "enabled": true
+    },
+    {
+      "handle": "PrakharMisra",
+      "enabled": true
+    },
+    {
+      "handle": "saffrontrail",
+      "enabled": true
+    },
+    {
+      "handle": "PWilsonDMK",
+      "enabled": true
+    },
+    {
+      "handle": "Subramanian_ma",
+      "enabled": true
+    },
+    {
+      "handle": "Anbil_Mahesh",
+      "enabled": true
+    },
+    {
+      "handle": "AmartyaLahiri",
+      "enabled": true
+    },
+    {
+      "handle": "FabrizioRomano",
+      "enabled": true
+    },
+    {
+      "handle": "PopnLockePod",
+      "enabled": true
+    },
+    {
+      "handle": "article19_fos",
+      "enabled": true
+    },
+    {
+      "handle": "CafeEconomics",
+      "enabled": true
+    },
+    {
+      "handle": "EmergingRoy",
+      "enabled": true
+    },
+    {
+      "handle": "ShivshankaMenon",
+      "enabled": true
+    },
+    {
+      "handle": "BharataFirst",
+      "enabled": true
+    },
+    {
+      "handle": "internetfreedom",
+      "enabled": true
+    },
+    {
+      "handle": "aarthivasudevan",
+      "enabled": true
+    },
+    {
+      "handle": "n_nilavazhagan",
+      "enabled": true
+    },
+    {
+      "handle": "YesSirHumphrey",
+      "enabled": true
+    },
+    {
+      "handle": "Snowden",
+      "enabled": true
+    },
+    {
+      "handle": "Dr_Ezhilan",
+      "enabled": true
+    },
+    {
+      "handle": "law_et_al",
+      "enabled": true
+    },
+    {
+      "handle": "TheHinduBooks",
+      "enabled": true
+    },
+    {
+      "handle": "ptrmadurai",
+      "enabled": true
+    },
+    {
+      "handle": "ChinmayTumbe",
+      "enabled": true
+    },
+    {
+      "handle": "chandrabprasad_",
+      "enabled": true
+    },
+    {
+      "handle": "jsaideepak",
+      "enabled": true
+    },
+    {
+      "handle": "TheTweetOfGod",
+      "enabled": true
+    },
+    {
+      "handle": "Yascha_Mounk",
+      "enabled": true
+    },
+    {
+      "handle": "livewire",
+      "enabled": true
+    },
+    {
+      "handle": "billburr",
+      "enabled": true
+    },
+    {
+      "handle": "isro",
+      "enabled": true
+    },
+    {
+      "handle": "bhash",
+      "enabled": true
+    },
+    {
+      "handle": "drmahendran_r",
+      "enabled": true
+    },
+    {
+      "handle": "rangarajan_ias",
+      "enabled": true
+    },
+    {
+      "handle": "TamalBandyo",
+      "enabled": true
+    },
+    {
+      "handle": "mknid",
+      "enabled": true
+    },
+    {
+      "handle": "ajay_shah",
+      "enabled": true
+    },
+    {
+      "handle": "rubenmasc",
+      "enabled": true
+    },
+    {
+      "handle": "mrajshekhar",
+      "enabled": true
+    },
+    {
+      "handle": "sneheshphilip",
+      "enabled": true
+    },
+    {
+      "handle": "mohanguruswamy",
+      "enabled": true
+    },
+    {
+      "handle": "AKanisetti",
+      "enabled": true
+    },
+    {
+      "handle": "RSeanRoldan",
+      "enabled": true
+    },
+    {
+      "handle": "krishashok",
+      "enabled": true
+    },
+    {
+      "handle": "andrewschulz",
+      "enabled": true
+    },
+    {
+      "handle": "sapinker",
+      "enabled": true
+    },
+    {
+      "handle": "TNYTForum",
+      "enabled": true
+    },
+    {
+      "handle": "karuppadanna",
+      "enabled": true
+    },
+    {
+      "handle": "notionpress",
+      "enabled": true
+    },
+    {
+      "handle": "JoeBiden",
+      "enabled": true
+    },
+    {
+      "handle": "AP_RaceCalls",
+      "enabled": true
+    },
+    {
+      "handle": "David_Boaz",
+      "enabled": true
+    },
+    {
+      "handle": "YoungIndiaFDN",
+      "enabled": true
+    },
+    {
+      "handle": "manjaribalu12",
+      "enabled": true
+    },
+    {
+      "handle": "CatoInstitute",
+      "enabled": true
+    },
+    {
+      "handle": "Rukmini",
+      "enabled": true
+    },
+    {
+      "handle": "ConanOBrien",
+      "enabled": true
+    },
+    {
+      "handle": "indiankanoon",
+      "enabled": true
+    },
+    {
+      "handle": "Warranem",
+      "enabled": true
+    },
+    {
+      "handle": "Artha__Global",
+      "enabled": true
+    },
+    {
+      "handle": "PureEcon",
+      "enabled": true
+    },
+    {
+      "handle": "mostlyeconomics",
+      "enabled": true
+    },
+    {
+      "handle": "CPRUrban",
+      "enabled": true
+    },
+    {
+      "handle": "AiyarYamini",
+      "enabled": true
+    },
+    {
+      "handle": "bill_easterly",
+      "enabled": true
+    },
+    {
+      "handle": "NandanNilekani",
+      "enabled": true
+    },
+    {
+      "handle": "GoalNews",
+      "enabled": true
+    },
+    {
+      "handle": "MirrorFootball",
+      "enabled": true
+    },
+    {
+      "handle": "virsanghvi",
+      "enabled": true
+    },
+    {
+      "handle": "Mouriya",
+      "enabled": true
+    },
+    {
+      "handle": "frp09",
+      "enabled": true
+    },
+    {
+      "handle": "BalaChinapalani",
+      "enabled": true
+    },
+    {
+      "handle": "Silva",
+      "enabled": true
+    },
+    {
+      "handle": "R_Thaler",
+      "enabled": true
+    },
+    {
+      "handle": "washingtonpost",
+      "enabled": true
+    },
+    {
+      "handle": "openculture",
+      "enabled": true
+    },
+    {
+      "handle": "HamsiniH",
+      "enabled": true
+    },
+    {
+      "handle": "SudarshanV6",
+      "enabled": true
+    },
+    {
+      "handle": "balajiikumar",
+      "enabled": true
+    },
+    {
+      "handle": "karthik_econ",
+      "enabled": true
+    },
+    {
+      "handle": "EconTalker",
+      "enabled": true
+    },
+    {
+      "handle": "rajbhagatt",
+      "enabled": true
+    },
+    {
+      "handle": "bariweiss",
+      "enabled": true
+    },
+    {
+      "handle": "JhaSanjay",
+      "enabled": true
+    },
+    {
+      "handle": "SpeechUnion",
+      "enabled": true
+    },
+    {
+      "handle": "varungandhi80",
+      "enabled": true
+    },
+    {
+      "handle": "ShivAroor",
+      "enabled": true
+    },
+    {
+      "handle": "Chellaney",
+      "enabled": true
+    },
+    {
+      "handle": "albyjohnV",
+      "enabled": true
+    },
+    {
+      "handle": "pallavi_shukla1",
+      "enabled": true
+    },
+    {
+      "handle": "holland_tom",
+      "enabled": true
+    },
+    {
+      "handle": "andrewdoyle_com",
+      "enabled": true
+    },
+    {
+      "handle": "johnstanly",
+      "enabled": true
+    },
+    {
+      "handle": "fravel",
+      "enabled": true
+    },
+    {
+      "handle": "RRajagopalanJNU",
+      "enabled": true
+    },
+    {
+      "handle": "AfterLife_Fans",
+      "enabled": true
+    },
+    {
+      "handle": "rickygervais",
+      "enabled": true
+    },
+    {
+      "handle": "statecraftdaily",
+      "enabled": true
+    },
+    {
+      "handle": "SushantSin",
+      "enabled": true
+    },
+    {
+      "handle": "WarOnTheRocks",
+      "enabled": true
+    },
+    {
+      "handle": "rajnathsingh",
+      "enabled": true
+    },
+    {
+      "handle": "gauthams3696",
+      "enabled": true
+    },
+    {
+      "handle": "GadSaad",
+      "enabled": true
+    },
+    {
+      "handle": "fs0c131y",
+      "enabled": true
+    },
+    {
+      "handle": "sullydish",
+      "enabled": true
+    },
+    {
+      "handle": "spectator",
+      "enabled": true
+    },
+    {
+      "handle": "CHSommers",
+      "enabled": true
+    },
+    {
+      "handle": "Ayaan",
+      "enabled": true
+    },
+    {
+      "handle": "DouglasKMurray",
+      "enabled": true
+    },
+    {
+      "handle": "tanvi_madan",
+      "enabled": true
+    },
+    {
+      "handle": "larryelder",
+      "enabled": true
+    },
+    {
+      "handle": "manupubby",
+      "enabled": true
+    },
+    {
+      "handle": "rhinohistorian",
+      "enabled": true
+    },
+    {
+      "handle": "SAVoices",
+      "enabled": true
+    },
+    {
+      "handle": "IDSAIndia",
+      "enabled": true
+    },
+    {
+      "handle": "IPCSNewDelhi",
+      "enabled": true
+    },
+    {
+      "handle": "MrsMThatcher",
+      "enabled": true
+    },
+    {
+      "handle": "palkisu",
+      "enabled": true
+    },
+    {
+      "handle": "JudicialWatch",
+      "enabled": true
+    },
+    {
+      "handle": "joerogan",
+      "enabled": true
+    },
+    {
+      "handle": "elonmusk",
+      "enabled": true
+    },
+    {
+      "handle": "PIBChennai",
+      "enabled": true
+    },
+    {
+      "handle": "SpaceX",
+      "enabled": true
+    },
+    {
+      "handle": "RamaNewDelhi",
+      "enabled": true
+    },
+    {
+      "handle": "MargRev",
+      "enabled": true
+    },
+    {
+      "handle": "EconJWatch",
+      "enabled": true
+    },
+    {
+      "handle": "sang1983",
+      "enabled": true
+    },
+    {
+      "handle": "BBCWorld",
+      "enabled": true
+    },
+    {
+      "handle": "Reuters",
+      "enabled": true
+    },
+    {
+      "handle": "nytimes",
+      "enabled": true
+    },
+    {
+      "handle": "TheEconomist",
+      "enabled": true
+    },
+    {
+      "handle": "thekaipullai",
+      "enabled": true
+    },
+    {
+      "handle": "DanishSait",
+      "enabled": true
+    },
+    {
+      "handle": "KumarKanal",
+      "enabled": true
+    },
+    {
+      "handle": "news7tamil",
+      "enabled": true
+    },
+    {
+      "handle": "IlaPatnaik",
+      "enabled": true
+    },
+    {
+      "handle": "VanditaMishraIE",
+      "enabled": true
+    },
+    {
+      "handle": "rajkamaljha",
+      "enabled": true
+    },
+    {
+      "handle": "iyervaidy",
+      "enabled": true
+    },
+    {
+      "handle": "YusufDFI",
+      "enabled": true
+    },
+    {
+      "handle": "EduMinOfIndia",
+      "enabled": true
+    },
+    {
+      "handle": "FinMinIndia",
+      "enabled": true
+    },
+    {
+      "handle": "MinistryWCD",
+      "enabled": true
+    },
+    {
+      "handle": "indiandiplomats",
+      "enabled": true
+    },
+    {
+      "handle": "IndianDiplomacy",
+      "enabled": true
+    },
+    {
+      "handle": "samirsaran",
+      "enabled": true
+    },
+    {
+      "handle": "TPF_Chennai",
+      "enabled": true
+    },
+    {
+      "handle": "dt_next",
+      "enabled": true
+    },
+    {
+      "handle": "NewIndianXpress",
+      "enabled": true
+    },
+    {
+      "handle": "mohitsatyanand",
+      "enabled": true
+    },
+    {
+      "handle": "rdc_south",
+      "enabled": true
+    },
+    {
+      "handle": "ChennaiTraffic",
+      "enabled": true
+    },
+    {
+      "handle": "Vidhi_India",
+      "enabled": true
+    },
+    {
+      "handle": "SibalAkhil",
+      "enabled": true
+    },
+    {
+      "handle": "pujamehra",
+      "enabled": true
+    },
+    {
+      "handle": "ICMRDELHI",
+      "enabled": true
+    },
+    {
+      "handle": "tjoseph0010",
+      "enabled": true
+    },
+    {
+      "handle": "WHO",
+      "enabled": true
+    },
+    {
+      "handle": "apar1984",
+      "enabled": true
+    },
+    {
+      "handle": "suhrith",
+      "enabled": true
+    },
+    {
+      "handle": "legaljournalist",
+      "enabled": true
+    },
+    {
+      "handle": "Telegraph",
+      "enabled": true
+    },
+    {
+      "handle": "sardesairajdeep",
+      "enabled": true
+    },
+    {
+      "handle": "StratNewsGlobal",
+      "enabled": true
+    },
+    {
+      "handle": "YashwantSinha",
+      "enabled": true
+    },
+    {
+      "handle": "nelsonvijay08",
+      "enabled": true
+    },
+    {
+      "handle": "orfonline",
+      "enabled": true
+    },
+    {
+      "handle": "RubinReport",
+      "enabled": true
+    },
+    {
+      "handle": "ThomasSowell",
+      "enabled": true
+    },
+    {
+      "handle": "udaykotak",
+      "enabled": true
+    },
+    {
+      "handle": "kiranshaw",
+      "enabled": true
+    },
+    {
+      "handle": "PIBHomeAffairs",
+      "enabled": true
+    },
+    {
+      "handle": "THChennai",
+      "enabled": true
+    },
+    {
+      "handle": "LakshmiK06",
+      "enabled": true
+    },
+    {
+      "handle": "aloysius_axl",
+      "enabled": true
+    },
+    {
+      "handle": "SJha1618",
+      "enabled": true
+    },
+    {
+      "handle": "Tejasvi_Surya",
+      "enabled": true
+    },
+    {
+      "handle": "dugalira",
+      "enabled": true
+    },
+    {
+      "handle": "KunalMajumder",
+      "enabled": true
+    },
+    {
+      "handle": "madversity",
+      "enabled": true
+    },
+    {
+      "handle": "NorbertElekes",
+      "enabled": true
+    },
+    {
+      "handle": "swapan55",
+      "enabled": true
+    },
+    {
+      "handle": "GHS",
+      "enabled": true
+    },
+    {
+      "handle": "NHM_TN",
+      "enabled": true
+    },
+    {
+      "handle": "bbctamil",
+      "enabled": true
+    },
+    {
+      "handle": "APanagariya",
+      "enabled": true
+    },
+    {
+      "handle": "MohanCRaja",
+      "enabled": true
+    },
+    {
+      "handle": "CarnegieIndia",
+      "enabled": true
+    },
+    {
+      "handle": "CSEP_Org",
+      "enabled": true
+    },
+    {
+      "handle": "ShamikaRavi",
+      "enabled": true
+    },
+    {
+      "handle": "DrBeelaIAS",
+      "enabled": true
+    },
+    {
+      "handle": "kaushikcbasu",
+      "enabled": true
+    },
+    {
+      "handle": "CPR_India",
+      "enabled": true
+    },
+    {
+      "handle": "parthjshah",
+      "enabled": true
+    },
+    {
+      "handle": "polimernews",
+      "enabled": true
+    },
+    {
+      "handle": "dinathanthi",
+      "enabled": true
+    },
+    {
+      "handle": "PttvNewsX",
+      "enabled": true
+    },
+    {
+      "handle": "KanchanGupta",
+      "enabled": true
+    },
+    {
+      "handle": "chennaicorp",
+      "enabled": true
+    },
+    {
+      "handle": "anupammanur",
+      "enabled": true
+    },
+    {
+      "handle": "theChinaDude",
+      "enabled": true
+    },
+    {
+      "handle": "PIB_India",
+      "enabled": true
+    },
+    {
+      "handle": "PTI_News",
+      "enabled": true
+    },
+    {
+      "handle": "MoHFW_INDIA",
+      "enabled": true
+    },
+    {
+      "handle": "jsamdaniel",
+      "enabled": true
+    },
+    {
+      "handle": "rohini_mohan",
+      "enabled": true
+    },
+    {
+      "handle": "Yazhlini2",
+      "enabled": true
+    },
+    {
+      "handle": "amitabhk87",
+      "enabled": true
+    },
+    {
+      "handle": "ananthkrishnan",
+      "enabled": true
+    },
+    {
+      "handle": "sanjeevsanyal",
+      "enabled": true
+    },
+    {
+      "handle": "DDNewslive",
+      "enabled": true
+    },
+    {
+      "handle": "nitingokhale",
+      "enabled": true
+    },
+    {
+      "handle": "globaltimesnews",
+      "enabled": true
+    },
+    {
+      "handle": "ashokhavarshini",
+      "enabled": true
+    },
+    {
+      "handle": "thecaravanindia",
+      "enabled": true
+    },
+    {
+      "handle": "DilliDurAst",
+      "enabled": true
+    },
+    {
+      "handle": "TheDeshBhakt",
+      "enabled": true
+    },
+    {
+      "handle": "dhume",
+      "enabled": true
+    },
+    {
+      "handle": "Vijayabaskarofl",
+      "enabled": true
+    },
+    {
+      "handle": "pbmehta",
+      "enabled": true
+    },
+    {
+      "handle": "IIG_GoI",
+      "enabled": true
+    },
+    {
+      "handle": "TheJaggi",
+      "enabled": true
+    },
+    {
+      "handle": "rohini_sgh",
+      "enabled": true
+    },
+    {
+      "handle": "UnamPillai",
+      "enabled": true
+    },
+    {
+      "handle": "narayani_basu",
+      "enabled": true
+    },
+    {
+      "handle": "scrowder",
+      "enabled": true
+    },
+    {
+      "handle": "Nidhi",
+      "enabled": true
+    },
+    {
+      "handle": "ThePrintIndia",
+      "enabled": true
+    },
+    {
+      "handle": "TakshashilaInst",
+      "enabled": true
+    },
+    {
+      "handle": "tylercowen",
+      "enabled": true
+    },
+    {
+      "handle": "ATabarrok",
+      "enabled": true
+    },
+    {
+      "handle": "Cold_Peace_",
+      "enabled": true
+    },
+    {
+      "handle": "AmrullahSaleh2",
+      "enabled": true
+    },
+    {
+      "handle": "k_satyarthi",
+      "enabled": true
+    },
+    {
+      "handle": "Neha_Mathews_",
+      "enabled": true
+    },
+    {
+      "handle": "salman7khurshid",
+      "enabled": true
+    },
+    {
+      "handle": "tmkrishna",
+      "enabled": true
+    },
+    {
+      "handle": "realDonaldTrump",
+      "enabled": true
+    },
+    {
+      "handle": "ashwinmahesh",
+      "enabled": true
+    },
+    {
+      "handle": "acorn",
+      "enabled": true
+    },
+    {
+      "handle": "Jairam_Ramesh",
+      "enabled": true
+    },
+    {
+      "handle": "TheNaikMic",
+      "enabled": true
+    },
+    {
+      "handle": "Ajayvirjakhar",
+      "enabled": true
+    },
+    {
+      "handle": "srajagopalan",
+      "enabled": true
+    },
+    {
+      "handle": "HMDatMI",
+      "enabled": true
+    },
+    {
+      "handle": "fpjindia",
+      "enabled": true
+    },
+    {
+      "handle": "IndianExpress",
+      "enabled": true
+    },
+    {
+      "handle": "NotSouthChennai",
+      "enabled": true
+    },
+    {
+      "handle": "ericweinstein",
+      "enabled": true
+    },
+    {
+      "handle": "EconomicTimes",
+      "enabled": true
+    },
+    {
+      "handle": "MKumaramangalam",
+      "enabled": true
+    },
+    {
+      "handle": "spectatorindex",
+      "enabled": true
+    },
+    {
+      "handle": "PRSLegislative",
+      "enabled": true
+    },
+    {
+      "handle": "kaul_vivek",
+      "enabled": true
+    },
+    {
+      "handle": "_YogendraYadav",
+      "enabled": true
+    },
+    {
+      "handle": "ccsindia",
+      "enabled": true
+    },
+    {
+      "handle": "SwarajyaMag",
+      "enabled": true
+    },
+    {
+      "handle": "gautambhatia88",
+      "enabled": true
+    },
+    {
+      "handle": "TitaniaMcGrath",
+      "enabled": true
+    },
+    {
+      "handle": "CIC_Chennai",
+      "enabled": true
+    },
+    {
+      "handle": "Neurophysik",
+      "enabled": true
+    },
+    {
+      "handle": "mafoikprajan",
+      "enabled": true
+    },
+    {
+      "handle": "ThamizhachiTh",
+      "enabled": true
+    },
+    {
+      "handle": "nsui",
+      "enabled": true
+    },
+    {
+      "handle": "epw_in",
+      "enabled": true
+    },
+    {
+      "handle": "DrSJaishankar",
+      "enabled": true
+    },
+    {
+      "handle": "d_jaishankar",
+      "enabled": true
+    },
+    {
+      "handle": "JP_LOKSATTA",
+      "enabled": true
+    },
+    {
+      "handle": "ThinkPragati",
+      "enabled": true
+    },
+    {
+      "handle": "ManishTewari",
+      "enabled": true
+    },
+    {
+      "handle": "AltNews",
+      "enabled": true
+    },
+    {
+      "handle": "mkatju",
+      "enabled": true
+    },
+    {
+      "handle": "anandmahindra",
+      "enabled": true
+    },
+    {
+      "handle": "sripriya",
+      "enabled": true
+    },
+    {
+      "handle": "free_thinker",
+      "enabled": true
+    },
+    {
+      "handle": "PChidambaram_IN",
+      "enabled": true
+    },
+    {
+      "handle": "mkvenu1",
+      "enabled": true
+    },
+    {
+      "handle": "KapilSibal",
+      "enabled": true
+    },
+    {
+      "handle": "whoseesitall",
+      "enabled": true
+    },
+    {
+      "handle": "airnewsalerts",
+      "enabled": true
+    },
+    {
+      "handle": "pbhushan1",
+      "enabled": true
+    },
+    {
+      "handle": "svaradarajan",
+      "enabled": true
+    },
+    {
+      "handle": "ashokgehlot51",
+      "enabled": true
+    },
+    {
+      "handle": "BDUTT",
+      "enabled": true
+    },
+    {
+      "handle": "CNN",
+      "enabled": true
+    },
+    {
+      "handle": "realDailyWire",
+      "enabled": true
+    },
+    {
+      "handle": "barandbench",
+      "enabled": true
+    },
+    {
+      "handle": "SachinPilot",
+      "enabled": true
+    },
+    {
+      "handle": "ahmedpatel",
+      "enabled": true
+    },
+    {
+      "handle": "smritiirani",
+      "enabled": true
+    },
+    {
+      "handle": "JM_Scindia",
+      "enabled": true
+    },
+    {
+      "handle": "MamataOfficial",
+      "enabled": true
+    },
+    {
+      "handle": "BJP4India",
+      "enabled": true
+    },
+    {
+      "handle": "AmitShah",
+      "enabled": true
+    },
+    {
+      "handle": "yadavakhilesh",
+      "enabled": true
+    },
+    {
+      "handle": "LiveLawIndia",
+      "enabled": true
+    },
+    {
+      "handle": "dhanyarajendran",
+      "enabled": true
+    },
+    {
+      "handle": "Ahmedshabbir20",
+      "enabled": true
+    },
+    {
+      "handle": "ANI",
+      "enabled": true
+    },
+    {
+      "handle": "SpokespersonMoD",
+      "enabled": true
+    },
+    {
+      "handle": "IAF_MCC",
+      "enabled": true
+    },
+    {
+      "handle": "indiannavy",
+      "enabled": true
+    },
+    {
+      "handle": "IndiaDST",
+      "enabled": true
+    },
+    {
+      "handle": "IndiaHistorypic",
+      "enabled": true
+    },
+    {
+      "handle": "gauravcsawant",
+      "enabled": true
+    },
+    {
+      "handle": "livefist",
+      "enabled": true
+    },
+    {
+      "handle": "devduttmyth",
+      "enabled": true
+    },
+    {
+      "handle": "arunjaitley",
+      "enabled": true
+    },
+    {
+      "handle": "billmaher",
+      "enabled": true
+    },
+    {
+      "handle": "benshapiro",
+      "enabled": true
+    },
+    {
+      "handle": "rahulpandita",
+      "enabled": true
+    },
+    {
+      "handle": "AyushmanNHA",
+      "enabled": true
+    },
+    {
+      "handle": "maiamofficial",
+      "enabled": true
+    },
+    {
+      "handle": "mkstalin",
+      "enabled": true
+    },
+    {
+      "handle": "KanimozhiDMK",
+      "enabled": true
+    },
+    {
+      "handle": "CMOTamilnadu",
+      "enabled": true
+    },
+    {
+      "handle": "suhasinih",
+      "enabled": true
+    },
+    {
+      "handle": "MEAIndia",
+      "enabled": true
+    },
+    {
+      "handle": "irfhabib",
+      "enabled": true
+    },
+    {
+      "handle": "EaswarSam",
+      "enabled": true
+    },
+    {
+      "handle": "ShashiTharoor",
+      "enabled": true
+    },
+    {
+      "handle": "nramind",
+      "enabled": true
+    },
+    {
+      "handle": "ThanthiTV",
+      "enabled": true
+    },
+    {
+      "handle": "karthickselvaa",
+      "enabled": true
+    },
+    {
+      "handle": "Hari_bsy",
+      "enabled": true
+    },
+    {
+      "handle": "Monishraju1",
+      "enabled": true
+    },
+    {
+      "handle": "nitinrnair",
+      "enabled": true
+    },
+    {
+      "handle": "panirudh007",
+      "enabled": true
+    },
+    {
+      "handle": "sathish_tk",
+      "enabled": true
+    },
+    {
+      "handle": "RKRadhakrishn",
+      "enabled": true
+    },
+    {
+      "handle": "RangarajPandeyR",
+      "enabled": true
+    },
+    {
+      "handle": "sumanthraman",
+      "enabled": true
+    },
+    {
+      "handle": "ShekharGupta",
+      "enabled": true
+    },
+    {
+      "handle": "rahulkanwal",
+      "enabled": true
+    },
+    {
+      "handle": "sagarikaghose",
+      "enabled": true
+    },
+    {
+      "handle": "Ram_Guha",
+      "enabled": true
+    },
+    {
+      "handle": "beemji",
+      "enabled": true
+    },
+    {
+      "handle": "neiltyson",
+      "enabled": true
+    },
+    {
+      "handle": "RichardDawkins",
+      "enabled": true
+    },
+    {
+      "handle": "arivalayam",
+      "enabled": true
+    },
+    {
+      "handle": "the_hindu",
+      "enabled": true
+    },
+    {
+      "handle": "THexplains",
+      "enabled": true
+    },
+    {
+      "handle": "htTweets",
+      "enabled": true
+    },
+    {
+      "handle": "IndiaToday",
+      "enabled": true
+    },
+    {
+      "handle": "UmarKhalidJNU",
+      "enabled": true
+    },
+    {
+      "handle": "TeestaSetalvad",
+      "enabled": true
+    },
+    {
+      "handle": "PMOIndia",
+      "enabled": true
+    },
+    {
+      "handle": "RahulGandhi",
+      "enabled": true
+    },
+    {
+      "handle": "INCIndia",
+      "enabled": true
+    },
+    {
+      "handle": "derekobrienmp",
+      "enabled": true
+    },
+    {
+      "handle": "Shehla_Rashid",
+      "enabled": true
+    },
+    {
+      "handle": "jigneshmevani80",
+      "enabled": true
+    },
+    {
+      "handle": "amitvarma",
+      "enabled": true
+    },
+    {
+      "handle": "vandhana0597",
+      "enabled": true
+    },
+    {
+      "handle": "ikamalhaasan",
+      "enabled": true
+    },
+    {
+      "handle": "TamilTheHindu",
+      "enabled": true
+    },
+    {
+      "handle": "pal___7",
+      "enabled": true
+    },
+    {
+      "handle": "narendramodi",
+      "enabled": true
+    },
+    {
+      "handle": "fzfawaz",
+      "enabled": true
+    },
+    {
+      "handle": "nareshmessirona",
+      "enabled": true
+    },
+    {
+      "handle": "das_kanna",
+      "enabled": true
+    },
+    {
+      "handle": "kingztonn",
+      "enabled": true
+    },
+    {
+      "handle": "rajinikanth",
+      "enabled": true
+    },
+    {
+      "handle": "Vairamuthu",
+      "enabled": true
+    },
+    {
+      "handle": "jk_rowling",
+      "enabled": true
+    },
+    {
+      "handle": "LeoDiCaprio",
+      "enabled": true
+    },
+    {
+      "handle": "RJ_Balaji",
+      "enabled": true
+    },
+    {
+      "handle": "AamAadmiParty",
+      "enabled": true
+    },
+    {
+      "handle": "ArvindKejriwal",
+      "enabled": true
+    },
+    {
+      "handle": "prakashraaj",
+      "enabled": true
+    },
+    {
+      "handle": "NatGeo",
+      "enabled": true
+    },
+    {
+      "handle": "HistoryInPics",
+      "enabled": true
+    },
+    {
+      "handle": "NASA",
+      "enabled": true
+    },
+    {
+      "handle": "arrahman",
+      "enabled": true
+    },
+    {
+      "handle": "DalaiLama",
+      "enabled": true
+    },
+    {
+      "handle": "MirzaSania",
+      "enabled": true
+    },
+    {
+      "handle": "sonamakapoor",
+      "enabled": true
+    },
+    {
+      "handle": "BarackObama",
+      "enabled": true
+    },
+    {
+      "handle": "priyankachopra",
+      "enabled": true
+    },
+    {
+      "handle": "deepikapadukone",
+      "enabled": true
+    },
+    {
+      "handle": "iamsrk",
+      "enabled": true
+    },
+    {
+      "handle": "aguerosergiokun",
+      "enabled": true
+    },
+    {
+      "handle": "Torres",
+      "enabled": true
+    },
+    {
+      "handle": "hazardeden10",
+      "enabled": true
+    },
+    {
+      "handle": "DavidLuiz_4",
+      "enabled": true
+    },
+    {
+      "handle": "NameisNani",
+      "enabled": true
+    },
+    {
+      "handle": "Samanthaprabhu2",
+      "enabled": true
+    },
+    {
+      "handle": "ChelseaFC",
+      "enabled": true
+    },
+    {
+      "handle": "DjokerNole",
+      "enabled": true
+    },
+    {
+      "handle": "rparthiepan",
+      "enabled": true
+    },
+    {
+      "handle": "menongautham",
+      "enabled": true
+    },
+    {
+      "handle": "ashwinravi99",
+      "enabled": true
+    },
+    {
+      "handle": "XabiAlonso",
+      "enabled": true
+    },
+    {
+      "handle": "selvaraghavan",
+      "enabled": true
+    },
+    {
+      "handle": "shrutihaasan",
+      "enabled": true
+    },
+    {
+      "handle": "vp_offl",
+      "enabled": true
+    },
+    {
+      "handle": "dhanushkraja",
+      "enabled": true
+    },
+    {
+      "handle": "DhivyaDharshini",
+      "enabled": true
+    },
+    {
+      "handle": "anirudhofficial",
+      "enabled": true
+    },
+    {
+      "handle": "madhankarky",
+      "enabled": true
+    },
+    {
+      "handle": "ARMurugadoss",
+      "enabled": true
+    },
+    {
+      "handle": "ChampionsLeague",
+      "enabled": true
+    },
+    {
+      "handle": "actorvijay",
+      "enabled": true
+    },
+    {
+      "handle": "premierleague",
+      "enabled": true
+    },
+    {
+      "handle": "luisnani",
+      "enabled": true
+    },
+    {
+      "handle": "rioferdy5",
+      "enabled": true
+    },
+    {
+      "handle": "D_DeGea",
+      "enabled": true
+    },
+    {
+      "handle": "Persie_Official",
+      "enabled": true
+    },
+    {
+      "handle": "WayneRooney",
+      "enabled": true
+    },
+    {
+      "handle": "ManUtd",
+      "enabled": true
+    },
+    {
+      "handle": "realmadriden",
+      "enabled": true
+    },
+    {
+      "handle": "KAKA",
+      "enabled": true
+    },
+    {
+      "handle": "M10",
+      "enabled": true
+    },
+    {
+      "handle": "Cristiano",
+      "enabled": true
+    },
+    {
+      "handle": "IPL",
+      "enabled": true
+    },
+    {
+      "handle": "FCBarcelona",
+      "enabled": true
+    },
+    {
+      "handle": "Google",
+      "enabled": true
+    },
+    {
+      "handle": "X",
+      "enabled": true
+    },
+    {
+      "handle": "BillGates",
+      "enabled": true
+    },
+    {
+      "handle": "adidasrunning",
+      "enabled": true
+    },
+    {
+      "handle": "PlayStation",
+      "enabled": true
+    },
+    {
+      "handle": "EA",
+      "enabled": true
+    },
+    {
+      "handle": "SportsCenter",
+      "enabled": true
+    },
+    {
+      "handle": "espn",
+      "enabled": true
+    },
+    {
+      "handle": "FIFAcom",
+      "enabled": true
+    },
+    {
+      "handle": "realmadrid",
+      "enabled": true
+    },
+    {
+      "handle": "YUVSTRONG12",
+      "enabled": true
+    },
+    {
+      "handle": "msdhoni",
+      "enabled": true
+    },
+    {
+      "handle": "3gerardpique",
+      "enabled": true
+    },
+    {
+      "handle": "clt20",
+      "enabled": true
+    },
+    {
+      "handle": "Maheshbhupathi",
+      "enabled": true
+    },
+    {
+      "handle": "sachin_rt",
+      "enabled": true
+    },
+    {
+      "handle": "commonwealthdel",
+      "enabled": true
+    },
+    {
+      "handle": "cesc4official",
+      "enabled": true
+    },
+    {
+      "handle": "srDaniAlves",
+      "enabled": true
+    },
+    {
+      "handle": "10Ronaldinho",
+      "enabled": true
+    },
+    {
+      "handle": "Carles5puyol",
+      "enabled": true
+    },
+    {
+      "handle": "Guaje7Villa",
+      "enabled": true
+    },
+    {
+      "handle": "andresiniesta8",
+      "enabled": true
+    },
+    {
+      "handle": "pranaykotas",
+      "enabled": true
+    },
+    {
+      "handle": "zeusisdead",
+      "enabled": true
+    },
+    {
+      "handle": "AndrewYang",
+      "enabled": true
+    },
+    {
+      "handle": "jordanbpeterson",
+      "enabled": true
+    },
+    {
+      "handle": "BretWeinstein",
+      "enabled": true
+    }
+  ],
+  "registry_note": "639 browser-extracted handles, 2 December 2026; X profile displayed 640."
+}
