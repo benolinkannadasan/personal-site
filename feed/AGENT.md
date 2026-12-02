@@ -21,5 +21,5 @@ Publish only validated feed.json and the relevant run audit file to the target b
 
 ## Operational state
 The 29 November 2026 scheduled GitHub write/readback test passed (commit bdb6af3).
-The 2 December 2026 public search trial yielded no usable posts. Direct opens for KartiPC, karpathy and David_Ornstein failed. The other 636 accounts were not checked during this trial.
+The initial 2 December 2026 cloud web-tool trial failed. Later raw HTTP requests from the local computer succeeded without X cookies. Repeated GitHub Actions probes returned 403 'Just a moment...' challenges for KartiPC and karpathy profiles, but 200 with post content for the known post 2128085308658860094. Account discovery is not proven. Never treat successful known-post reads as a successful 639-account collection. See QA.md.
 No recurring task is active. Browser-assisted collection requires the user's connected browser; it does not prove unattended cloud access. A working content retrieval test is required before enabling a recurring collector.
