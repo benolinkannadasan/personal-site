@@ -6,7 +6,7 @@ for(const url of urls){
   try{
     const response=await fetch(url,{signal:AbortSignal.timeout(20000),redirect:'follow'});
     const html=await response.text(),decoded=html.replaceAll('\\"','"');
-    results.push({url,status:response.status,final_url:response.url,bytes:Buffer.byteLength(html),elapsed_ms:Date.now()-started,title:html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]||null,has_post_text:decoded.includes('"full_text"'),has_expected_post:html.includes('2128085308658860094'),has_expected_text:html.includes('Devakottai'),has_challenge:/captcha|verify you are human|access denied|just a moment/i.test(html)});
+    results.push({url,server:response.headers.get('server'),cf_mitigated:response.headers.get('cf-mitigated'),has_cloudflare_challenge:html.includes('/cdn-cgi/challenge-platform/')||html.includes('_cf_chl_opt'),status:response.status,final_url:response.url,bytes:Buffer.byteLength(html),elapsed_ms:Date.now()-started,title:html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]||null,has_post_text:decoded.includes('"full_text"'),has_expected_post:html.includes('2128085308658860094'),has_expected_text:html.includes('Devakottai'),has_challenge:/captcha|verify you are human|access denied|just a moment/i.test(html)});
   }catch(error){results.push({url,error:error.message,cause:error.cause?.message||null,elapsed_ms:Date.now()-started});}
 }
 const report={tested_at:new Date().toISOString(),environment:process.env.GITHUB_ACTIONS?'github-actions':'local',authenticated:false,results};
