@@ -6,7 +6,7 @@ function node(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.
 function safePost(p){try{const u=new URL(p.url);return u.protocol==='https:'&&u.hostname==='x.com'&&/^\/[A-Za-z0-9_]+\/status\/\d+$/.test(u.pathname);}catch{return false;}}
 function link(text,url){const e=node('a',text);e.href=url;e.target='_blank';e.rel='noopener noreferrer';return e;}
 function render(){
-  const q=$('search').value.trim().toLowerCase();
+  const q=$('search').value.trim().toLowerCase().replace(/^@/,'');
   const filtered=feed.items.filter(p=>safePost(p)&&(topic==='all'||p.topics.includes(topic))&&(!q||(p.summary+' '+p.handle).toLowerCase().includes(q)));
   $('feed-heading').textContent=labels[topic];$('posts').replaceChildren();let unknown=false;
   for(const p of filtered.slice(0,limit)){

@@ -33,7 +33,7 @@ jobs:
         with:
           node-version: 22
       - run: node --check feed/reader.js
-      - run: node --test scripts/feed.test.mjs
+      - run: node --test scripts/feed.test.mjs scripts/reader.test.mjs
       - run: node scripts/feed.mjs check
       - run: node scripts/feed.mjs plan
       - run: node scripts/build.mjs
