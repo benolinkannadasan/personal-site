@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "timezone": "Asia/Kolkata",
+  "updated_at": null,
+  "items": [],
+  "last_run": {
+    "status": "blocked",
+    "attempted_at": "2026-12-02T14:17:48.000Z",
+    "attempted_accounts": 3,
+    "total_accounts": 639,
+    "attempted_handles": [
+      "KartiPC",
+      "karpathy",
+      "David_Ornstein"
+    ],
+    "exhaustive": false,
+    "note": "The first public X retrieval trial was blocked. Your 639 accounts are registered, but no verified recent posts were obtained.",
+    "checks": [
+      "Scheduled GitHub write and readback succeeded on 29 November 2026.",
+      "Public search returned unrelated X help pages for the trial accounts.",
+      "Direct public opens failed for KartiPC, karpathy and David_Ornstein.",
+      "The other 636 accounts have not been checked in this trial.",
+      "No recurring task is active."
+    ]
+  }
+}

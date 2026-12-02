@@ -1,0 +1,44 @@
+name: Check feed
+on:
+  pull_request:
+    paths: ['feed/**', 'scripts/feed*', 'scripts/build.mjs', '.github/workflows/feed-check.yml']
+  push:
+    branches: [feat/x-feed-agent]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-x-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test public X access without login
+        run: node scripts/x-access-probe.mjs
+      - name: Save diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-public-access-probe
+          path: x-access-probe.json
+          retention-days: 7
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check feed/reader.js
+      - run: node --test scripts/feed.test.mjs scripts/reader.test.mjs
+      - run: node scripts/feed.mjs check
+      - run: node scripts/feed.mjs plan
+      - run: node scripts/build.mjs
+      - name: Verify reader assets in Pages output
+        run: |
+          test -f dist/feed/index.html
+          test -f dist/feed/feed-config.json
+          test -f dist/feed/feed.json
